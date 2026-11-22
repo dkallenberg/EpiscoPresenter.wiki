@@ -20,12 +20,16 @@ in the top bar.
 
 **Schedule services…** opens one window with two choices:
 
-* **One service:** a service on a date and time, of any kind. The title
-  fills itself in from the church year (*The Twenty-Fifth Sunday after
-  Pentecost*); you can change it. Click **Create & open**.
-* **The coming Sundays:** a service for each of the next 1–8 Sundays (4 by
-  default) that doesn't have one yet, at each of the parish's service times
-  that's ticked. Click **Schedule**.
+* **One service:** a service on a date, of any kind. **Time** offers the
+  parish's regular services (below), each bringing its rite, music and
+  bulletin paper, or **Other…** for any time; the **Music** and **Bulletin
+  paper** can be changed for this one. The title fills itself in from the
+  church year (*The Twenty-Fifth Sunday after Pentecost*); you can change
+  it. Click **Create & open**.
+* **Regular services:** each regular service that's ticked, for the next
+  1–8 weeks (4 by default), where there isn't one yet, each with its own
+  rite, music and paper. Click **Schedule**. (For these, the Prayers of the
+  People and Eucharistic Prayer are those last chosen for each rite.)
 
 Both share these settings, which are remembered for next time:
 
@@ -36,7 +40,8 @@ Both share these settings, which are remembered for next time:
 | **Rite** | Rite II (the default) or Rite I. |
 | **Readings** | Track 1 or Track 2, for the Season after Pentecost. |
 | **Bible** | NRSVue or NRSV, for the reading texts. |
-| **Prayers of the People** | Forms I–VI, the Rite I prayer, or *usual for the rite*. |
+| **Prayers of the People** | Forms I–VI, the Rite I prayer, *usual for the rite*, or the parish's own (see [Library and media](Library-and-Media#the-parishs-own-prayers-of-the-people-and-eucharistic-prayers)). |
+| **Eucharistic Prayer** | *Dialogue and Sanctus only*, or a whole prayer: A–D (Rite II), I or II (Rite I), or the parish's own. A whole prayer includes the Sanctus and the Proper Preface. |
 
 All of these can be changed later for one service in **⚙ Settings →
 Service settings**.
@@ -50,7 +55,9 @@ Kyrie in Advent and Lent), Salutation, **the propers**, Sermon, Nicene Creed,
 Prayers of the People, Confession, Absolution, Peace, Offertory Hymn, the
 Great Thanksgiving, Sanctus, Lord's Prayer, Breaking of the Bread,
 Invitation, Communion Hymn, Postcommunion Prayer, announcements, Closing
-Hymn and Dismissal.
+Hymn and Dismissal. The **Prelude** and **Postlude** have their places at
+the top and bottom of the service list, waiting for the music's title and
+composer.
 
 **The propers are added for you** from the lectionary: the Collect of the
 Day, the readings and psalm (of the chosen track) and the Gospel, with the
@@ -78,6 +85,27 @@ And for any Eucharist:
   the Creed.
 * **Confirmation, Reception, Reaffirmation**, with the bishop.
 
+## Regular services
+
+**⚙ Settings → Parish details → Services** lists the parish's regular
+services. Each has:
+
+| Setting | |
+| --- | --- |
+| **Day** and **Time** | Sunday at 8:00, Wednesday at 12:10, … |
+| **Name** | Optional: *Early service* |
+| **Rite** | Rite I or Rite II |
+| **Bulletin paper** | The parish's, or its own (an 8:00 bulletin on a letter sheet) |
+| **Music** | The places it has music: Prelude, Entrance Hymn, Hymn of Praise (the Gloria sung), Gradual, Sequence, Offertory Anthem, Offertory Hymn, Communion Hymn, Closing Hymn, Postlude; or **No music** |
+
+A new service follows its music: hymn places it does not use are left out,
+a Gradual and a Sequence hymn go before the Gospel (in that order), the
+Offertory Anthem after the Peace, an unsung Hymn of Praise is the Gloria
+under its own name, and a prelude or postlude not played is left out of the
+bulletin (and off To do). All but the day and time can be changed when a
+service is made. (An older parish file's Sunday service times become
+regular services with the usual music.)
+
 ## Templates
 
 A template is your own order of service, for example *Lent, Rite I* or
@@ -93,6 +121,15 @@ for its season, and the standard order where there is none. The **Service
 order templates** card on the Services screen lets you edit, rename or
 delete templates. Services already made from a template don't change.
 
+**A new week from a template or a copy.** A service made from a template,
+or as a **copy of a service**, keeps its order: a hymn you took out stays
+out, a Sequence hymn stays between the Epistle and the Gospel, and each item
+prints as it did. The day's Collect, readings and psalm take the old ones'
+places. Everything chosen week by week starts empty, so it is on **To do**
+again: the hymns (but a sung Sanctus), the preacher, the anthems' titles and
+composers, the prelude and postlude, and the announcements' Google Slides
+link. The psalm is the new day's, with no antiphon or setting chosen yet.
+
 ## Propers for another day
 
 To use a holy day's readings, a Lesser Feast or different readings:
@@ -100,6 +137,23 @@ To use a holy day's readings, a Lesser Feast or different readings:
 **Observance**, tick what you want (Collect in Rite I or II, readings, psalm,
 alternatives) and click **Add to service**. The items go after the selected
 item in the service list.
+
+## When someone else has a service open
+
+Each planner marks the service it has open in the shared folder. On the
+**Services** screen a service someone else has open says **Open on
+Rector's computer** (the name set with the parish library folder). If you
+open it, it's **view only** and the top bar says **Open on Rector's
+computer · Take over**:
+
+* To look, or to print the bulletin, just carry on.
+* To change it, click **Take over**. It reloads as last saved and is yours;
+  on the Rector's computer it turns view only within about half a minute,
+  with a note saying who took it over. What they changed before that is
+  saved.
+
+A computer that crashes or goes to sleep stops counting after about 3
+minutes.
 
 ## Saving
 

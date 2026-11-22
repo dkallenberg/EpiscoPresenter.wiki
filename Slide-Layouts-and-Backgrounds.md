@@ -34,7 +34,9 @@ with the day:
 | White (Christmas, Easter, feasts) | the white and gold set |
 | Blue, or Violet in Advent | the Advent set (purple and blue) |
 | Violet in Lent | the Lent set (muted purple) |
-| Red, Black | drawn by the app in the colour |
+| Red in Holy Week (Palm Sunday, Maundy Thursday) | the Blood Red set |
+| Black (Good Friday, Holy Saturday) | the Black set |
+| Red on other days (Pentecost, martyrs) | the Bright Red set |
 
 The colour comes from the service (**⚙ Settings → Service settings**), or an
 item's own colour in the Editor (**More… → Colour**).
@@ -52,11 +54,25 @@ shared through the parish library folder.
    to resize it. Arrow keys nudge it.
 3. On the right set the font, size, colour, bold, italic and alignment, or
    untick **Show this element**.
-4. **Reset element** or **Reset <type>** goes back to the built-in layout.
+4. **Make this the default** keeps the layout as it is now as the parish's
+   default (shared with every computer). **Reset element** and **Reset …
+   to the default** go back to it; **Built-in layout** goes back to the
+   layout the app comes with.
 
-### How much text a slide holds
+On slides without a title or section heading (most prayers), the text box
+grows up into their space, even when you've left a gap between the boxes.
 
-Under the settings, **Text on … slides** sets:
+On the stream's **Bottom Bar**, the gold box holds a psalm's title only
+(during the Eucharistic Prayer the camera covers the top of the picture),
+and the psalm's **Musical setting image** sits under it, 700 wide. The
+sanctuary's **Title** slide sets its heading and title together in the
+middle of the glass.
+
+### Lines, line breaks and indents
+
+Pick a slide type (for the live stream: Left side, Bottom Bar, Lower Third,
+Hymn) and, under the element settings on the right, **Lines, line breaks
+and indents on … slides** sets:
 
 * **Lines per slide.** The sanctuary holds 9 lines (the size of the
   Confession's slides) unless you change it. The stream fits what its text

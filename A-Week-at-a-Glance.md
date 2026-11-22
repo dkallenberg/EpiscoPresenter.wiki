@@ -5,10 +5,10 @@ A typical week for a parish with an 8:00 and a 10:30 service.
 ## Early in the week (EpiscoPlanner)
 
 1. **☰ Services.** If the coming Sunday isn't listed, click **Schedule
-   services… → The coming Sundays**. The services are made with the day's
+   services… → Regular services**. The services are made with the day's
    name, colour, collect, readings and psalm already in place.
 2. **Open the service** and look at **To do** beside the bulletin. It lists
-   what's still needed, and each line opens the place to fix it:
+   what's still needed; each line opens a small window to fill it in:
    * **Reading texts.** Click **Reading texts…** and either import the
      parish's Bible file once (then every reading fills itself in) or paste
      each reading. See [Bulletin and script](Bulletin-and-Script#reading-texts).
@@ -17,12 +17,19 @@ A typical week for a parish with an 8:00 and a 10:30 service.
      paste its words in the **Editor**. See [Editing items](Editing-Items#hymns).
    * **The preacher.** Select **The Sermon** and choose the preacher in the
      Editor.
+   * **The prelude and postlude.** Click **♪ Prelude** at the top of the
+     service list (**♪ Postlude** at the bottom) and give the title and
+     composer.
+   * **The psalm's music** (if it's sung with an antiphon): in the psalm's
+     **Psalm layout**, choose the antiphon and the setting. See
+     [Editing items](Editing-Items#the-psalm).
 3. Make any other changes: a different Eucharistic Prayer, a seasonal
    blessing, an announcement slide, a video. See
    [Editing items](Editing-Items) and
    [Slides, events and video](Slides-Events-and-Video).
 4. On the **Bulletin** tab, click **Export to Word**, check it, and print.
 5. On the **Script** tab, **Export to Word** makes the officiant's copy.
+   Click a hymn there to choose how much of it the script prints.
 
 ## By Saturday (EpiscoPlanner)
 
