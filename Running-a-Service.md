@@ -16,8 +16,6 @@ EpiscoPresenter's window has three parts:
 2. Open the screens with the **monitor icon** at the right end of the top
    bar, beside the **⚙** gear.
 3. Check the two previews on the right: **Sanctuary** and **Live Stream**.
-   One is large and the other small; click the small one to show it large,
-   or choose **Both** above them to see both large.
 
 Until the first item is shown, **Before the service** runs: the
 announcements slides loop on the sanctuary screen, and the live stream
@@ -71,15 +69,11 @@ Slides tab marks those steps *holds*.
 
 ## The buttons
 
-Under the previews: **Prev** and **Next**, then **Blackout** on its own
-row, then a quieter row with **Clear Text**, **Clear Media** and **Before the
-service**.
-
 | Button | Key | Does |
 | --- | --- | --- |
+| **Clear Text** | Esc | Hides the words and leaves the background. Undone when you move to another slide. |
 | **Blackout** | B | Blacks out the **sanctuary screen only**. The live stream carries on. Stays on until pressed again. |
 | **🔓 / 🔒** | | Locks Blackout as it is, on or off, so it can't be changed by accident (below). |
-| **Clear Text** | Esc | Hides the words and leaves the background. Undone when you move to another slide. |
 | **Clear Media** | M | Stops a picture or video. |
 | **Before the service** | | Goes back to the announcements loop. |
 
@@ -96,12 +90,10 @@ dark through the sermon and the Peace. Click **🔒** to unlock.
 
 ## Stage messages
 
-Click **Stage message** under the buttons to open the box (it stays open
-or closed as you leave it). Type a message and press **Enter**, or click a
+Type a message under **Stage message** and press **Enter**, or click a
 preset (*Slow down*, *Speed up*, *Mic is off*, *Stream is live*). It appears
 on the control screens of every computer, never on the sanctuary screen or
-the stream. While it's showing, it's above the box with **Clear**, which
-removes it.
+the stream. **Clear** removes it.
 
 ## Announcements
 
