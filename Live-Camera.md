@@ -34,7 +34,7 @@ EpiscoPresenter never opens one.
 
 | | |
 | --- | --- |
-| **Camera** button (key **C**) | The camera full screen on the sanctuary. The button stays red while it's up. The next slide takes it down, as do **Clear All** and **Before the service**. **Blackout** still blacks out the screen. |
+| **Camera** button (key **C**) | The camera full screen on the sanctuary. The button stays red while it's up. The next slide or **Before the service** takes it down. On the tablet remote, **Clear all** also takes it down. **Blackout** still blacks out the screen. |
 | **Camera** on the [tablet remote](Tablet-Remote) | The same. |
 | A planned item | In the Editor, **Appearance → Sanctuary**, choose the look **Live camera: what the stream shows (no slide)**. |
 
