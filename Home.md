@@ -40,7 +40,6 @@ title, which opens the part of the guide about that window.
 | Plan Sundays, holy days and events | [Planning services](Planning-Services) |
 | Change the words, hymns, readings and psalm | [Editing items](Editing-Items) |
 | Make the bulletin and the script | [Bulletin and script](Bulletin-and-Script) |
-| Turn an existing bulletin into a service with AI | [Services from a bulletin with an AI assistant](Services-from-a-Bulletin-with-AI) |
 | Keep the prayer list and change how names are read in the prayers | [Prayer list and prayer wording](Prayer-List) |
 | Keep prayers, hymns, pictures and videos for later | [Library and media](Library-and-Media) |
 | Run the service on Sunday | [Running a service](Running-a-Service) |

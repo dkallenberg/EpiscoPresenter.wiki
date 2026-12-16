@@ -11,7 +11,6 @@
 * [Planning services](Planning-Services)
 * [Editing items](Editing-Items)
 * [Bulletin and script](Bulletin-and-Script)
-* [Services from a bulletin with an AI assistant](Services-from-a-Bulletin-with-AI)
 * [Prayer list and prayer wording](Prayer-List)
 * [Library and media](Library-and-Media)
 
