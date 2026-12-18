@@ -35,21 +35,8 @@ From top to bottom:
    (Celebrant, People, Deacon, Reader, All, Rubric…), shown as a plain label
    until you point at the row or click into it. The speaker sets the
    colour and style: the People's and All's parts are bold (the priest's
-   never are), and rubrics are red italics.
-   * **Where a rubric appears:** under a Rubric row's speaker are four tick
-     boxes, **Sanctuary**, **Live stream**, **Bulletin** and **Script**.
-     Untouched, a rubric shows in the usual places: on the live stream and
-     in the bulletin and script, not on the sanctuary screen (a psalm's
-     rubrics are left out of the bulletin). Tick or untick a box to choose
-     for that rubric alone; **Usual** puts it back. The website bulletin
-     follows the Bulletin box.
-   In a **hymn** the rows are the song's parts instead: **Verse 1, 2 …**
-   (one past the last verse is offered, and **+ ADD BLOCK** starts the next
-   verse), **Refrain**, **Chorus**, **Bridge**, **Intro**, **Outro**, and for
-   sung responses or parts **Cantor**, **Choir**, **Call**, **All** (bold),
-   **Men**, **Women**, **This Side** and **That Side** (a new row after
-   Cantor or Call is All; Men and Women, and This Side and That Side,
-   alternate). These are offered only in hymns.
+   never are), and rubrics are red italics. A hymn's rows are its verses
+   and parts instead (below).
    * Each line in a row is one line on the screen. **Enter** starts a new
      line; **Tab** and **⇧Tab** indent and outdent it.
    * Hover between rows for **+ ADD BLOCK**, **§ Heading** (starts a new
@@ -67,6 +54,32 @@ From top to bottom:
    * **⌘B / ⌘I** (Ctrl on Windows) for bold and italic.
 
 **Save to Library** keeps a copy of the item for later services.
+
+### Where a rubric appears
+
+A rubric shows in the bulletin and the script, and not on the slides. (A
+psalm's rubrics are left out of the bulletin too.) To change that for one
+rubric, use the four tick boxes under its speaker: **Sanctuary**,
+**Live stream**, **Bulletin** and **Script**. **Usual** puts it back. The
+website bulletin follows the Bulletin box.
+
+### A hymn's rows
+
+In a hymn the rows are the song's parts:
+
+* **Verse 1, 2 …**: the next number is offered, and **+ ADD BLOCK** starts
+  the next verse.
+* **Refrain**, **Chorus**, **Antiphon**, **Bridge**, **Intro** and **Outro**.
+* For sung responses: **Cantor**, **Choir**, **Call** and **All** (bold).
+  A new row after Cantor or Call is All.
+* For parts: **Men** and **Women**, **This Side** and **That Side**, or **Left Side**
+  and **Right Side**. A new row takes the other one.
+
+On the sanctuary screen every part but a verse is named beside its words
+(Refrain, Cantor, Left Side …); verse numbers are not shown. The verses,
+Refrain, Chorus and Bridge share the hymn's type. When a hymn has other
+parts too, each of them gets its own font (plain, italic, or plain italic),
+the same on every slide, so the congregation can tell at a glance who sings.
 
 ### Undo
 
@@ -90,9 +103,10 @@ they're shown, not edited: the Editor shows the text read-only with a
 **Make a parish version to edit** button.
 
 Click it to save a copy dated today in the Library and switch the item to
-that copy, which you can then change freely. To use your version in every
-new service, select it in the Library and click **Set as default**. See
-[Library and media](Library-and-Media#versions-of-prayer-book-texts).
+that copy, which you can then change freely. An item with other versions
+has a **Version** list at the top of the Editor, to use another one in this
+service only. To use your version in every new service, or for the rest,
+see [Versions](Library-and-Media#versions).
 
 ## Hymns
 
@@ -128,6 +142,12 @@ renames its place.
    it. The library keeps it by number and title, so it can be the entrance
    hymn this week and the closing hymn next time.
 
+**A long verse over two sanctuary slides:** give both blocks the same
+verse number (two **Verse 1** blocks) with a **new slide** between them.
+The sanctuary shows them as two slides. The live stream joins them into
+one verse under one number, on one slide (unless a break says **Live
+stream only**), and the bulletin and script print them as one verse.
+
 **Verses sung.** A hymn with numbered verses has **Verses sung** in the
 Editor, under its title and number: a tick for each verse, all ticked to start. Untick
 a verse that is not sung and it is left out of the slides, the bulletin
@@ -135,8 +155,7 @@ and the script, with the refrain after it; its words stay in the hymn, so
 ticking it brings it back, and **All** ticks them all again. The choice is
 this service's only (a hymn from the Library starts with every verse). The
 bulletin's line says which verses: *Entrance Hymn — Lift Up Your Heads ·
-Hymn 436, vs. 1–3 & 5* (one verse: *v. 2*). It is kept in the service plan
-(`verses = [1, 2, 3, 5]`).
+Hymn 436, vs. 1–3 & 5* (one verse: *v. 2*).
 
 **A picture of the hymn.** If you have the hymn as a picture, music and
 words together, choose it in **Hymn words → Picture of the hymn** (from the
@@ -158,6 +177,13 @@ By default the slides show a reading's title and responses only (*The Word
 of the Lord. / Thanks be to God.*), and the congregation follows in the
 bulletin. To project the text too, tick **Show the reading on the slides**
 in the reading's panel.
+The title and responses stay title cards; the scripture itself is shown
+on old paper with dark text on the sanctuary screen, and on the live
+stream the whole reading is in an old-paper bar across the lower third,
+with the camera above. (A reading given a background of its own, or the
+service's own look for readings, is kept instead.)
+The Gospel works the same way: its scripture goes on old paper on both
+screens, and its music and announcement keep the usual bar on the stream.
 
 ## The Psalm
 
@@ -255,7 +281,8 @@ The usual rule is then:
 so the printed pages don't repeat the words, the congregation reads large
 words in the church, and people at home see both. "The words" are the text
 after the picture on its slide, up to the next heading, slide break or
-picture; rubrics are always kept.
+picture. Rubrics aren't counted as the words: they follow their own rule
+(the bulletin and the script, unless the rubric chooses other places).
 
 ![The Editor for a sung Opening Acclamation: Where it shows, then the music picture marked This music includes the words after it, then the Celebrant's and People's lines](images/music-with-words.jpg)
 

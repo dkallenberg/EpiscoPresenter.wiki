@@ -10,14 +10,15 @@ one **Look**:
 | As usual for the item's type | As usual for the item's type |
 | Stained glass: light, colour or charcoal | Text on the left, camera on the right |
 | Black, as for hymn lyrics | Wide text on the left (hymns) |
-| Blank: a black screen | Bar across the bottom |
-| | Lower third over the camera |
+| Live camera: what the stream shows (no slide) | Bar across the bottom |
+| Blank: a black screen | Lower third over the camera |
 | | Full screen, like the sanctuary |
 | | Camera only: nothing shown |
 
 **More…** in each card has the details: the **Background** (built-in
-designs in the season's colour, black, the stream's key colour, or a
-picture from the media library), the **Layout**, light or dark **Text**,
+designs in the season's colour, black, the stream's key colour, the
+[live camera](Live-Camera) on the sanctuary, or a picture from the media
+library), the **Layout**, light or dark **Text**,
 and how the picture **Fits**.
 
 * **Use for all … items** makes this look the default for every item of the
@@ -40,6 +41,45 @@ with the day:
 
 The colour comes from the service (**⚙ Settings → Service settings**), or an
 item's own colour in the Editor (**More… → Colour**).
+
+## Background sets
+
+The parish can add its own sets of background pictures, for a season (a
+Christmas set), a colour, or a special day (a patronal festival).
+
+1. **⚙ Settings → Background sets… → ＋ New set**, and give it a name.
+2. Tick the **Colours** and **Seasons** it is for. A set ticked *White* and
+   *Christmas* is used for white at Christmas; one ticked only *White* for
+   every white day. The set naming both is used before one naming only one.
+   A set with nothing ticked is used only by the services that choose it.
+3. Add its **Pictures**, each 1920 × 1080, one for each place:
+
+   | Place | File name | Used for |
+   | --- | --- | --- |
+   | Sanctuary · prayers | `sanctuary-prayers` | light middle panel behind dark text |
+   | Sanctuary · title cards | `sanctuary-title` | darker middle panel behind light text |
+   | Sanctuary · psalms | `sanctuary-psalms` | dark charcoal middle panel behind light text |
+   | Sanctuary · hymn words | `sanctuary-hymn` | (optional: black otherwise) |
+   | Live stream · prayers | `stream-prayers` | text at the left, camera at the right |
+   | Live stream · hymns | `stream-hymn` | the wide text panel light in color |
+   | Live stream · bar across the bottom | `stream-bar-bottom` | psalms, Eucharistic Prayer, Gospel |
+   | Live stream · lower third | `stream-lower-third` | readings, sermon, announcements |
+   | Live stream · lower-third box | `stream-lower-third-box` | the box alone, on a transparent background (PNG) |
+   | Live stream · welcome window | `stream-welcome` | before and after the service |
+
+   **Choose…** on a place adds its picture. **Add pictures…** adds several
+   at once if their file names say their place (`sanctuary-prayers.png`,
+   `Christmas stream prayers.jpg` …). A place without a picture uses the
+   built-in artwork. Sets made with the older names (`glass-light.png` …)
+   still work.
+4. If the lower-third box is light, tick **The lower-third box is light**
+   so its words are drawn dark.
+
+Sets are kept in the parish library folder, so every computer has them.
+
+**One service only:** in **⚙ Settings → Service settings**, choose the set
+under **Background set**. *Automatic* goes back to choosing by colour and
+season.
 
 ## Slide layouts
 

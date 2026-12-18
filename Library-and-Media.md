@@ -64,20 +64,47 @@ same hymn number, or the same kind and title) is marked **×2** in the list.
 Select it to see the others and click **Keep this one** to remove the rest.
 Services keep their own words, so nothing else changes.
 
-### Versions of Prayer Book texts
+### Versions
 
-The Prayer Book's own text is protected. The parish can keep its own
-versions of any BCP item alongside it:
+An item can be kept in more than one version: the parish's wording of a
+Prayer Book text, the traditional Lord's Prayer, or a sung and a said form
+of one of your own prayers. Prayer Book texts themselves can't be changed,
+so a parish version is how you change one.
 
 1. Select the item. Under **Versions**, **BCP** is the Prayer Book's text
-   and each parish copy is labelled with the day it was made.
-2. **Make a copy** copies the version shown. **Add & edit** puts it in the
-   open service and opens the Editor. When you've changed it, **Save to
-   Library** asks whether to **update** that copy or **save a new** one.
-3. **Set as default** makes the version shown the one **new services** use.
-   Set **BCP** as the default to go back to the Prayer Book's text.
+   (**Original** for your own items), and each copy is listed by what
+   makes it different (*St. James*, *Sung*, *Lent*), or by the day it was
+   made if it has no description.
+2. **Make a copy** copies the version shown and asks what makes it
+   different. **Describe…** changes that later. Pick a version and click
+   **Edit** (or **Add & edit**, to put it in the open service) to change
+   it; the others stay as they were. **Save to Library** asks whether to
+   **update** that version or **save a new** one.
+3. **Set as default** makes the version shown the one used by default:
+   for a Prayer Book text, the one **new services** use (set **BCP** to go
+   back to the Prayer Book); for your own items, the one the Library adds
+   when you double-click or click **Add to service** (new services don't
+   add your own items by themselves).
 
-Services already made keep the text they were made with.
+**In one service only:** select the item in the service and choose from
+**Version** at the top of the Editor. Services already made keep the text
+they were made with.
+
+An item with versions shows **▸ 3 versions** on its card. Click it to list
+each version (★ marks the default); click one to see it, or double-click to
+add it. **★ Mine** lists every version separately. Deleting the original of
+your own item keeps its copies, and the oldest copy becomes the original.
+
+Some Prayer Book texts come as versions of one item: **The Lord's Prayer**
+(*Contemporary* and *Traditional*), and the Rite II **Opening
+Acclamation** (*Ordinary*, *Easter* and *Lent*, where new services still
+choose by the season, each with its own default). Other forms, such as
+each form of the Prayers of the People, are separate items.
+
+In a service the description is left off: the Library says *The Lord's
+Prayer (traditional)*, but the service list, bulletin, script and slides
+say *The Lord's Prayer*. (Hymns, readings, psalms and anthems keep their
+whole titles.)
 
 ## Hymns
 
@@ -110,10 +137,8 @@ the same number in different books are different hymns in the Library.
 only. Click **All** (or another kind) to see everything; selecting
 another item puts the list back.
 
-**A picture of the hymn.** In the Editor's **Hymn words**, **Picture of the
-hymn** takes a picture of the hymn's music and words (from the `music/Hymn`
-folder). The bulletin (in Full text) and the script print the picture in
-place of the words; the screens show the words.
+A hymn can also have a picture of its music and words, printed in place of
+the words: see [Editing items](Editing-Items#hymns).
 
 ![The Library: the parish's Hymn 66 selected, with Delete, Edit and Add to service, and ＋ New… above the list](images/library.png)
 
@@ -156,6 +181,10 @@ Service settings** for the open service, for services in its rite.
 * The day's Proper Preface goes in where the prayer says "Here a Proper
   Preface is sung or said…", or after the presider's first words following
   "It is right to give … thanks and praise".
+* In a parish copy of a Prayers of the People, or one of your own, the
+  names from the prayer list go where you put markers such as `{Sick}` or
+  `{Bishops}` (**Insert name ▾** in the Editor). See [the wording around
+  the names](Prayer-List#the-wording-around-the-names).
 
 ## Propers
 
@@ -163,6 +192,12 @@ Service settings** for the open service, for services in its rite.
 any date: Sundays (Years A, B and C, Track 1 or 2), holy days, and the
 Lesser Feasts. The Prayer Book's rules decide which observance takes
 precedence. Tick what you want and click **Add to service**.
+
+The **Daily Office** tab gives the psalms, lessons and canticles for
+**Morning Prayer** or **Evening Prayer** on a date, from the Prayer Book's
+two-year Daily Office Lectionary, with the Collect of the Day. Evening
+Prayer before a Sunday or holy day has the eve's lessons and the next day's
+collect. (A new service of Morning or Evening Prayer already has them.)
 
 ## Media
 
