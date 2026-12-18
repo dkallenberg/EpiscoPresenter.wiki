@@ -41,8 +41,7 @@ window also has a link to the full screen behind it.
   this service, one to a line, with the petition each goes in and the
   prayer list's names beside it, each with how long it has been on the
   list. **Use the prayer list** fills them in; **Checked ✓** saves. A box
-  left blank keeps the Prayer Book's words. See [Prayer list and prayer
-  wording](Prayer-List).
+  left blank keeps the Prayer Book's words.
 
 ![The hymn window from To do: the book, the hymn number 66 typed, Hymn 66 found in the Library, verses 1, 2 and 4 ticked, and Use for Entrance Hymn](images/todo-hymn.jpg)
 
@@ -77,13 +76,9 @@ appears in the bar above it:
 | --- | --- |
 | **Reference line** | The title, the opening words and the page or hymn number: *Collect for Purity — Almighty God, to you all hearts are open… BCP 355* |
 | **Full text** | Every word, with speaker labels and the people's parts in bold |
-| **Responses only** | The title and just what the people say, each after the line that cues it (below) |
+| **Responses only** | The title and just what the people say, each after the line that cues it (just its end when it is long: *… Therefore we proclaim the mystery of faith:*); a litany's call and response, said after every petition, is printed once after *At the end of each petition,* |
 | **Title only** | Just the title |
 | **Left out** | Nothing |
-
-In **Responses only**, a long cue is shortened to its end (*… Therefore we
-proclaim the mystery of faith:*). A litany's response, said after every
-petition, is printed once, after *At the end of each petition,*.
 
 The usual choice for each kind of item is underlined: Prayer Book texts as
 reference lines, hymns as title and number, the sermon and announcements as
@@ -156,30 +151,7 @@ beyond what the parish's use of the translation allows.
   service's; a regular service can have its own, and Parish details holds
   the parish's usual one.
 * The service starts on the first page, under the title, in Garamond 12 pt
-  with half-inch margins (unless the cover is a title page, below).
-* **Cover** sets where the cover's picture goes for this service:
-  * **Logo above the title** (the usual).
-  * **Logo beside the title**: at the left, as tall as the title, day and
-    date, which are centred beside it.
-  * **Title page: picture at the left**: the first page to itself, the
-    picture the page's full height at the left and the title, day and date
-    centred in the rest. The service starts on the next page.
-  * **Title page: picture above**: the first page to itself, the picture
-    above the title, day and date, all in the middle of the page. **Size**
-    (Small, Medium or Large; Medium at first) sets how large the picture is.
-
-  On either title page, **Caption** puts a line or two in italics under the
-  picture (e.g. *May angels lead you into paradise.*); leave it empty for
-  none. A caption that would take more than two lines is set smaller (down
-  to the text's size) to keep it to two.
-
-  Parish details holds the parish's usual way; a service set otherwise keeps
-  its own. The script's cover never has a page to itself.
-* **Cover picture…** uses a different picture on this service's cover in
-  place of the parish logo (PNG or JPEG). One from outside the library
-  folder is copied into its `media` folder, so every computer has it.
-  **✕ Parish logo** goes back to the logo. The back page keeps the parish
-  logo.
+  with half-inch margins.
 * **Service time** goes on the cover, e.g. *November 9, 2025 at 8 o'clock in
   the morning*, with the Sunday's name from the date.
 * **Export to Word** saves a `.docx` (in the library's `bulletins` folder,
@@ -187,8 +159,7 @@ beyond what the parish's use of the translation allows.
   **book fold**: Word shows one page at a time and prints two on each side
   of the sheet, in booklet order. Print on both sides, flipping on the short
   edge, and fold the stack in half. Make last touches in Word if you like.
-  Print from Word itself: book fold is a Word setting, and other programs
-  may not keep it.
+  (LibreOffice and Google Docs ignore book fold.)
 
 ## The script
 
@@ -243,9 +214,32 @@ posting words online; its notice from Parish details prints at the end.
 
 ## The prayer list
 
-The prayer list, the names read in the Prayers of the People and the words
-around them have their own page: [Prayer list and prayer
-wording](Prayer-List).
+**Prayer list…** (in the bar above the bulletin) holds the names read in
+the Prayers of the People, in two parts:
+
+* **Changes rarely** (first, folded: click it to open): the Archbishop, the Presiding Bishop, your bishop(s),
+  the clergy and those in authority, each with a title read after the
+  name (*Fr. Thomas*, *Rector*), and your town or city (*Riverton*), read
+  in Form I for "this city (town, village, *N.*)" and in Forms V and VI,
+  and the saints remembered (your patron saint, say). Every service reads
+  these as the list has them.
+* **Week to week**: the sick, the departed and thanksgivings. Type a name
+  as it is to be read (*Mary*, *the Williams family*). Each name shows how
+  many weeks it has been on the list; **Keep again** starts its weeks
+  again, **✕** takes it off.
+ A list from the *Prayers of the People
+Weaver* comes in with **Import Weaver list…**.
+
+A service follows the list, so its prayers change as soon as you save the
+list, until the list is checked for it: **To do → Check the prayer list**
+shows this week's names, which you can change for that service only, and
+**Checked ✓** keeps them. After that, **Use the prayer list** brings in
+later changes. A box left blank keeps the Prayer Book's words.
+
+In **Parish details → Prayer list** choose one list for every service or a
+list for each regular service, whether names stay until taken off or are
+dropped after some weeks (for each group too), and whether to leave the
+names of the sick off the website bulletin.
 
 ## Parish details
 

@@ -32,7 +32,6 @@ then opens full screen like an app.
 | **Next ▶** and **◀ Back** | Step both screens, as the computer's own buttons do. |
 | **Service** (the list) | Every item; tap one to see its slides, tap a slide to show it. **Before the service** goes back to the announcements. |
 | **Blackout** | The sanctuary screen black (the live stream carries on). Locked on the computer, it can't be changed from the tablet. |
-| **Camera** | The [live camera](Live-Camera) full screen on the sanctuary until you turn it off (the live stream carries on). |
 | **Hide words** / **Clear all** | As on the computer. |
 | **Message** | A message to the people on stage (*Slow down*, *Mic is off* …). It shows at the top of every remote and on the computer until someone clears it. |
 
@@ -43,7 +42,7 @@ the one showing now outlined. An announcements item set to step through
 shows each slide's picture in the list, to tap. The pictures come from the
 sanctuary computer's downloaded copy of the deck, so it must have shown or
 checked the deck once (it does when the service opens). They need a recent
-tablet (iPadOS 17.4 or later, or Chrome 119 or later); an older one shows
+tablet (iPadOS 17.4 or later, or a recent Chrome); an older one shows
 "Announcements" in words instead.
 
 The remote is always dark, so it doesn't light up the person holding it in
@@ -87,23 +86,11 @@ If the tablet does sleep, the remote reconnects when it wakes.
 ## An access code
 
 Anyone on the network who has the address can use the remote. On a shared
-or public Wi-Fi network, set an access code. There's no setting for it in
-the app yet, so it goes in EpiscoPresenter's settings file, `node.json`:
-
-1. Quit EpiscoPresenter on the sanctuary computer.
-2. Open `node.json` in a text editor (TextEdit or Notepad):
-   * **Mac:** Finder → **Go → Go to Folder…** →
-     `~/Library/Application Support/org.episcopresenter.app/`
-   * **Windows:** File Explorer's address bar →
-     `%APPDATA%\org.episcopresenter.app\`
-3. Change the line `"access_token": null,` to
-   `"access_token": "your-code",` (keep the quotation marks and the comma),
-   save, and open EpiscoPresenter again.
-4. With a live-stream computer, do the same there with the same code (see
-   [Two computers](Two-Computers)).
-
-The QR code then carries the code, so a tablet that scans it needs nothing
-more. Otherwise the remote asks for it.
+or public Wi-Fi network, set an access code: add
+`"access_token": "your-code"` to `node.json` on the sanctuary computer (and
+the same on the live-stream computer, if there is one; see
+[Two computers](Two-Computers)). The QR code then carries the code, so a
+tablet that scans it needs nothing more. Otherwise the remote asks for it.
 
 ## If it won't connect
 

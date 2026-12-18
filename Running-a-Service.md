@@ -12,7 +12,7 @@ EpiscoPresenter's window has three parts:
 ## Before you start
 
 1. Open the service from **☰ Services** (services sent from the planner are
-   marked **✓ On this computer**).
+   under **From the planner**).
 2. Open the screens with the **monitor icon** at the right end of the top
    bar, beside the **⚙** gear.
 3. Check the two previews on the right: **Sanctuary** and **Live Stream**.
@@ -72,14 +72,13 @@ Slides tab marks those steps *holds*.
 ## The buttons
 
 Under the previews: **Prev** and **Next**, then **Blackout** on its own
-row, **Camera** under it, then a quieter row with **Clear Text**, **Clear Media** and **Before the
+row, then a quieter row with **Clear Text**, **Clear Media** and **Before the
 service**.
 
 | Button | Key | Does |
 | --- | --- | --- |
 | **Blackout** | B | Blacks out the **sanctuary screen only**. The live stream carries on. Stays on until pressed again. |
 | **🔓 / 🔒** | | Locks Blackout as it is, on or off, so it can't be changed by accident (below). |
-| **Camera** | C | The [live camera](Live-Camera) full screen on the **sanctuary screen only**. It stays up across slides until you press it again. **Camera ⚠** means the camera isn't connected: the slide stays up. |
 | **Clear Text** | Esc | Hides the words and leaves the background. Undone when you move to another slide. |
 | **Clear Media** | M | Stops a picture or video. |
 | **Before the service** | | Goes back to the announcements loop. |

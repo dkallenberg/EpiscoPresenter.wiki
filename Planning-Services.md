@@ -11,14 +11,11 @@ in the top bar.
   in the church year, its lectionary year and Proper, and its colour.
   Click one to open it. Hover it and click ✕ to delete it.
 * **Past services** are folded away below.
-* In EpiscoPresenter, the services marked ready in the planner are shown in
-  these lists, each card saying where its copy stands (**✓ On this
-  computer**, **Updated in the planner**…) with **Refresh** when needed.
-  One not copied yet shows with a dashed border. This weekend's services
-  that were *not* marked ready show too, with **⚠ Not marked Ready** and
-  **Download** to copy one here now.
+* **From the planner** (EpiscoPresenter) lists the services marked ready in
+  the planner.
 * **Open file…** opens a service from anywhere; **Example** opens a sample
-  service to try things out.
+  service to try things out. To make a service from a bulletin you
+  already have, see [Services from a bulletin, with AI](Services-from-a-Bulletin-with-AI).
 
 ## Schedule services
 
@@ -137,28 +134,6 @@ again: the hymns (but a sung Sanctus), the preacher, the anthems' titles and
 composers, the prelude and postlude, and the announcements' Google Slides
 link. The psalm is the new day's, with no antiphon or setting chosen yet.
 
-**Lessons and Carols.** A ready-made template, *Lessons and Carols with
-Holy Eucharist* (Rite II, for the First Sunday after Christmas Day), comes
-with the project but isn't installed with the app. To add it:
-
-1. On the project's
-   [GitHub page](https://github.com/dkallenberg/EpiscoPresenter), click
-   **Code → Download ZIP** and open the ZIP file.
-2. Find the folder `examples/templates/lessons-and-carols-eucharist`.
-3. Copy that whole folder into the `templates` folder of the parish
-   library. With Google Drive, upload it at **drive.google.com** into the
-   parish folder's `templates` folder; it reaches every computer by
-   itself. With GitHub, quit EpiscoPlanner, copy it into `templates` in
-   the app's copy of the library (see
-   [where the app keeps its copy](Parish-Library-on-GitHub#where-the-app-keeps-its-copy)),
-   and open EpiscoPlanner again: it sends it to GitHub. With a folder on
-   this computer, copy it there.
-
-It is then listed with your other templates. Its Nine Lessons stay as they
-are each year: the day's Collect, and the day's Gospel read as the Ninth
-Lesson, come from the lectionary, and the day's other readings and psalm
-are left out. The carols are on **To do** each year.
-
 ## Propers for another day
 
 To use a holy day's readings, a Lesser Feast or different readings:
@@ -196,9 +171,7 @@ Drive (signed in from the app), the note beside it says whether it has
 reached Drive: **Uploading to Drive…**, then **Uploaded to Drive ✓**. Wait for
 *Uploaded* before shutting the computer down; if you close the planner
 sooner, it asks whether to wait for the upload first. (With Google Drive for
-desktop, its own icon shows when the upload is done. With the library on
-GitHub, **⇡ Not sent yet** beside the service on the Services screen shows
-until it has gone: see [Parish library on GitHub](Parish-Library-on-GitHub#day-to-day).)
+desktop, its own icon shows when the upload is done.)
 
 ## Sending a service to the presentation computer
 

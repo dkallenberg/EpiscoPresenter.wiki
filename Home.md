@@ -12,8 +12,8 @@ Two desktop apps (Mac and Windows) for Episcopal worship:
 
 Both apps share one **parish library folder**, usually a shared Google
 Drive folder that the apps reach themselves (no Google Drive for desktop
-needed), or a private GitHub repository, so a service planned in
-EpiscoPlanner is ready on the presentation computer on Sunday morning. Each computer works from its own
+needed), so a service planned in EpiscoPlanner is ready on the
+presentation computer on Sunday morning. Each computer works from its own
 copy, so the internet can't hold up a service.
 
 Download the apps from the
@@ -22,26 +22,18 @@ after that they keep themselves up to date.
 
 ![EpiscoPresenter during a service: the service list, the slides, and what the sanctuary screen and the live stream are showing](images/presenter.png)
 
-## Help in the apps
-
-This guide opens from the apps: **⚙ Settings → User guide…**, or press
-**F1** (⌘? on a Mac). Many windows have a **?** in a circle beside their
-title, which opens the part of the guide about that window.
-
 ## Where to start
 
 | If you want to… | Read |
 | --- | --- |
 | Install the apps | [Installing](Installing) |
 | Set the apps up the first time | [First-time setup](First-Time-Setup) |
-| Set up the parish library in Google Drive | [Parish library in Google Drive](Parish-Library-on-Google-Drive) |
-| Keep the parish library on GitHub instead | [Parish library on GitHub](Parish-Library-on-GitHub) |
 | See what a normal week looks like | [A week at a glance](A-Week-at-a-Glance) |
 | Plan Sundays, holy days and events | [Planning services](Planning-Services) |
 | Change the words, hymns, readings and psalm | [Editing items](Editing-Items) |
 | Make the bulletin and the script | [Bulletin and script](Bulletin-and-Script) |
-| Keep the prayer list and change how names are read in the prayers | [Prayer list and prayer wording](Prayer-List) |
 | Keep prayers, hymns, pictures and videos for later | [Library and media](Library-and-Media) |
+| Turn an existing bulletin into a service with an AI assistant | [Services from a bulletin, with AI](Services-from-a-Bulletin-with-AI) |
 | Run the service on Sunday | [Running a service](Running-a-Service) |
 | Use a sanctuary computer and a live-stream computer | [Two computers](Two-Computers) |
 | Step through the service from an iPad or phone | [Tablet remote](Tablet-Remote) |
