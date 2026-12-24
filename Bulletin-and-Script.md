@@ -201,6 +201,33 @@ beyond what the parish's use of the translation allows.
   EpiscoBulletin control Word, and Word may ask to **Grant File Access**:
   allow both, choosing the **Word PDF** folder if Word asks for one, and
   it won't ask again. The script's **PDF** has a page to each page.
+* **Print pages (trial)** (in the same menu) opens a window with the bulletin
+  on its real pages, side by side as the folded bulletin opens, with any
+  blank pages where they fall. **Save PDF for printing…** saves those same
+  pages as a booklet, made by the app itself: neither Word nor LibreOffice is
+  needed. It is in EB Garamond, which comes with the app, so its lines and
+  pages can differ a little from Word's. The window follows changes made in
+  the Bulletin tab; the text is not edited there.
+  * **Page breaks** are chosen for the whole bulletin at once: a title stays
+    with its text, a short item is kept whole, the people's answer stays with
+    what it answers, and no item leaves only a line or two on a page.
+  * **Fit to pages…** says how many pages the text fills and how many are
+    left over on the last sheet, and gives the choices: leave it as it is, or
+    condense it to 12 pages, 8 and so on, each with what would change.
+    Where pages break badly, it also offers the same number of pages with
+    better breaks. One
+    page left over suits a picture; for three, condensing is suggested; two
+    can go either way. **Use this** keeps the choice with the service (save
+    the service as usual).
+  * To condense, only as far as needed: two lines of a hymn or prayer go on
+    one line where both fit (a stroke between a hymn's); then a little less
+    space; then hymns and prayers as paragraphs; then less space again; then
+    smaller text (not under 11 pt). Clear a box in the dialog to leave one of
+    these out. The psalms keep their lines.
+  * **Add a picture…** (PNG or JPEG) puts art on a page left over, before the
+    back page. A picture never adds a sheet: if the text grows into its page,
+    the picture is left out and the window says so.
+  * All this changes only these pages: not the Word file or the slides.
 
 ### The header image and cover
 
